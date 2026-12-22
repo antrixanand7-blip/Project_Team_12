@@ -1,0 +1,15 @@
+venv/
+backend/venv/
+__pycache__/
+.env
+*.pyc
+*.h5
+node_modules/
+backend/static/voice_*.mp3
+backend/.env
+project_doc_extracted.txt
+screenshots/page_*.png
+screenshots/page_*.jpg
+backend/data/*.db
+tests/.tmp_agroscan.db
+
